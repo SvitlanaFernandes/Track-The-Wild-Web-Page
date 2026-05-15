@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrackTheWild</title>
+<style>
+        *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+        }
+        body{
+            margin: 10px;
+        }
+        .navbar{
+            background: black;
+        }
+        .brandname{
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+            text-decoration: none;
+        }
+        .header{
+            color: white;
+            font-family: serif;
+            text-decoration: none;
+        }
+         .packages-section{
+      height:100vh);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px;
+    }
+    .packages-box{
+      width:100%;
+      max-width:1400px;
+      background:white;
+      border-radius:25px;
+      padding:50px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+    }
+    .section-title{
+      text-align:center;
+      margin-bottom:45px;
+    }
+
+    .section-title h1{
+      color:#1b4332;
+      font-size:3rem;
+      margin-bottom:10px;
+    }
+
+    .section-title p{
+      color:#666;
+    }
+    .package-card{
+      background:#f8f9fa;
+      border-radius:20px;
+
+      overflow:hidden;
+
+      transition:0.4s;
+
+      height:100%;
+
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    }
+    .package-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .package-card img{
+      width:100%;
+      height:230px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:25px;
+      text-align:center;
+    }
+
+    .card-content h3{
+      color:#1b4332;
+      margin-bottom:15px;
+    }
+    .card-content p{
+      color:#555;
+      margin-bottom:15px;
+      line-height:1.7;
+    }
+
+    .price{
+      font-size:2rem;
+      font-weight:bold;
+      color:#2d6a4f;
+      margin-bottom:20px;
+    }
+.custom-btn{
+      display:inline-block;
+      padding:12px 28px;
+      background:#2d6a4f;
+      color:white;
+      text-decoration:none;
+      border-radius:12px;
+      transition:0.3s;
+    }
+
+    .custom-btn:hover{
+      background:#1b4332;
+    }
+    .section-title{
+                    text-align:center;
+                    margin-bottom:50px;
+                    }
+
+            .section-title h1{
+            font-family:'Cinzel',serif;
+            font-size:2.5rem;
+            color:#1b4332;
+            margin-bottom:10px;
+            }
+             @media(max-width:992px){
+
+  body{
+    overflow:auto;
+  }
+
+  .navbar{
+    padding:12px 0;
+  }
+
+  .navbar-brand{
+    font-size:1.5rem;
+  }
+
+  .nav-link{
+    margin-left:0;
+    margin-top:10px;
+  }
+
+  .hero h1,
+  .hero-content h1,
+  .section-title h1{
+    font-size:2.5rem;
+  }
+
+  .hero p,
+  .hero-content p{
+    font-size:1rem;
+  }
+
+  .about-section,
+  .contact-section,
+  .packages-section,
+  .main-section{
+    height:auto;
+    padding:25px;
+  }
+
+  .about-box,
+  .contact-box,
+  .packages-box,
+  .content-box{
+    padding:30px;
+  }
+  .about-image,
+  .contact-image,
+  .about-img,
+  .package-card img{
+    min-height:300px;
+    height:300px;
+  }
+
+  .about-content,
+  .contact-content,
+  .card-content{
+    padding:30px;
+  }
+
+  .about-content h1,
+  .contact-content h1,
+  .section-title h2{
+    font-size:2.2rem;
+  }
+
+
+  .package-card,
+  .mission-card,
+  .team-card{
+    margin-bottom:20px;
+  }
+
+}
+
+
+
+@media(max-width:768px){
+  .navbar-brand{
+    font-size:1.3rem;
+  }
+
+  .hero h1,
+  .hero-content h1,
+  .section-title h1,
+  .about-content h1,
+  .contact-content h1{
+    font-size:2rem;
+  }
+
+  p{
+    font-size:0.95rem;
+    line-height:1.7;
+  }
+
+  .about-section,
+  .contact-section,
+  .packages-section,
+  .main-section{
+    padding:15px;
+  }
+
+  .about-content,
+  .contact-content,
+  .card-content{
+    padding:20px;
+  }
+
+
+  .about-image,
+  .contact-image,
+  .about-img,
+  .package-card img{
+    height:250px;
+    min-height:250px;
+  }
+
+  .custom-btn{
+    width:100%;
+    padding:12px;
+    font-size:0.95rem;
+  }
+
+  .package-card,
+  .mission-card,
+  .team-card{
+    border-radius:15px;
+  }
+
+}
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+    
+            <a href="#" class="brandname">TrackTheWild</a>
+            <a href="index.html" class="header">HOME </a>
+            <a href="dest.html" class="header">DESTINATIONS </a>
+            <a href="packages.html" class="header">PACKAGES </a>
+            <a href="about.html" class="header">ABOUT US </a>
+            <a href="contact.html" class="header">CONTACT </a>
+        </div>
+
+    </nav>
+     <section class="packages-section">
+
+    <div class="packages-box">
+
+      <div class="section-title">
+
+        <h1>Safari Packages</h1>
+
+        <p>
+          Choose the perfect adventure and explore the beauty of the wild.
+        </p>
+
+      </div>
+      <div class="row g-4">
+
+        <!-- Card 1 -->
+
+        <div class="col-lg-4 col-md-6">
+
+          <div class="package-card">
+
+            <img src="jeep.jpg "alt="jeep safari">
+            <div class="card-content">
+
+              <h3>Jeep Safari</h3>
+
+              <p>
+                Experience thrilling wildlife tours through dense forests
+                with expert guides.
+              </p>
+
+              <div class="price">₹2999</div>
+
+              <a href="contact.html" class="custom-btn">
+                Book Now
+              </a>
+
+            </div>
+          </div>
+     </div>
+        <div class="col-lg-4 col-md-6">
+
+          <div class="package-card">
+
+            <img src="night.jpg" alt="night safari">
+
+            <div class="card-content">
+
+              <h3>Night Safari</h3>
+               <p>
+                Discover nocturnal wildlife and enjoy a magical forest
+                experience under the stars.
+              </p>
+
+              <div class="price">₹4999</div>
+
+              <a href="contact.html" class="custom-btn">
+                Book Now
+              </a>
+            </div>
+          </div>
+        </div>
+         <div class="col-lg-4 col-md-6">
+
+          <div class="package-card">
+
+            <img src="camp.jpg" alt="camping">
+            <div class="card-content">
+              <h3>Camping Adventure</h3>
+              <p>
+                Relax in nature with campfires, scenic views, and unforgettable
+                outdoor experiences.
+              </p>
+              <div class="price">₹6999</div>
+ <a href="contact.html" class="custom-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

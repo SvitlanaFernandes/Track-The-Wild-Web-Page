@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+        *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+        }
+        body{
+            margin: 10px;
+        }
+        .navbar{
+            background: black;
+        }
+        .brandname{
+            color: white;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 30px;
+            text-decoration: none;
+        }
+        .header{
+            color: white;
+            font-family: serif;
+            text-decoration: none;
+        }
+       .about-section{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px;
+    }
+     .about-box{
+      width:100%;
+      max-width:1400px;
+      background:white;
+      border-radius:25px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.12);
+    }
+    .about-image{
+      background-image: url('safari.jpg');
+      background-size:cover;
+      background-position:center;
+      height:100%;
+      min-height:600px;
+    }
+     .about-content{
+      padding:60px;
+    }
+
+    .about-content h1{
+      color:#1b4332;
+      font-size:3rem;
+      margin-bottom:25px;
+    }
+    .about-content p{
+      line-height:1.9;
+      margin-bottom:20px;
+      color:#444;
+    }
+
+    .info-box{
+      background:#d8f3dc;
+      padding:20px;
+      border-radius:15px;
+      margin-top:20px;
+    }
+    .info-box h5{
+      color:#1b4332;
+      margin-bottom:10px;
+    }
+         .about-content h1{
+            font-family:'Cinzel',serif;
+            font-size:2.5rem;
+            color:#1b4332;
+            margin-bottom:10px;
+            }
+            @media(max-width:992px){
+
+      body{
+        overflow:auto;
+      }
+
+      .about-section{
+        height:auto;
+      }
+
+      .about-content{
+        padding:40px;
+      }
+
+      .about-content h1{
+        font-size:2.3rem;
+      }
+
+    }
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="brandname">TrackTheWild</a>
+            <a href="index.html" class="header">HOME </a>
+            <a href="dest.html" class="header">DESTINATIONS </a>
+            <a href="packages.html" class="header">PACKAGES </a>
+            <a href="about.html" class="header">ABOUT US </a>
+            <a href="contact.html" class="header">CONTACT </a>
+        </div>
+    </nav>
+    <section class="about-section">
+    <div class="about-box">
+      <div class="row g-0">
+        <div class="col-lg-6">
+          <div class="about-image"></div>
+        </div>
+         <div class="col-lg-6">
+          <div class="about-content">
+            <h1>About TrackTheWild</h1>
+            <p>
+              TrackTheWild is a jungle safari and eco-tourism platform
+              designed for nature lovers and adventure seekers.
+            </p>
+            <p>
+              We organize immersive wildlife experiences, forest expeditions,
+              and unforgettable safari adventures across breathtaking landscapes.
+            </p>
+            <p>
+              Our goal is to connect travelers with nature while promoting
+              conservation and responsible tourism.
+            </p>
+            <div class="info-box">
+                 <h5>🌿 Our Mission</h5>
+              <p>
+                Protect wildlife, inspire exploration, and preserve the beauty
+                of nature for future generations.
+              </p>
+            </div>
+          </div>
+        </div>
+        </div>
+    </div>
+  </section>
+</body>
+</html>
